@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Mentor</title>
+
+    <link rel="icon" type="image/x-icon" href="/images/logo_tab.svg" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <img src="/images/logo.svg" alt="image" />
+      </div>
+      <div>
+        <nav class="nav">
+          <ul>
+            <li>
+              <a href="javascript:void(0)">
+                Explore
+                <i class="fa-solid fa-chevron-down"></i>
+              </a>
+              <ul class="underlist">
+                <li>
+                  <a href="javascript:void(0)">
+                    <i class="fa-solid fa-bezier-curve"></i>
+                    LEARNING PATHS
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">
+                    <i class="fa-solid fa-desktop"></i>
+                    CHALLENGES
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">
+                    <i class="fa-solid fa-code"></i>
+                    SOLUTIONS
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">
+                    <i class="fa-solid fa-newspaper"></i>
+                    ARTICLES
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="javascript:void(0)">
+                For Companies
+                <i class="fa-solid fa-chevron-down"></i>
+              </a>
+              <ul class="underlist">
+                <li>
+                  <a href="javascript:void(0)">
+                    <i class="fa-solid fa-user"></i>
+                    HIRE DEVELOPERS</a
+                  >
+                </li>
+                <li>
+                  <a href="javascript:void(0)">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    TRAIN DEVELOPERS
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="javascript:void(0)"
+                >Unlock <span class="pro">PRO</span></a
+              >
+            </li>
+            <li>
+              <a href="javascript:void(0)" class="login"
+                >LOG IN WITH GITHUB
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="fast-track">
+      <div class="fast-track-text">
+        <h1>
+          Fast-track your developer career with <span class="pro">PRO</span>
+        </h1>
+        <div>
+          <h4>
+            <i class="fa-solid fa-check" style="color: #63e6be"></i>
+            Get AI-powered feedback on every solution
+          </h4>
+          <h4>
+            <i class="fa-solid fa-check" style="color: #63e6be"></i>
+            Choose from 50+ portfolio-ready premium projects
+          </h4>
+          <h4>
+            <i class="fa-solid fa-check" style="color: #63e6be"></i>
+            Access professional Figma design files
+          </h4>
+        </div>
+        <a href="javascript:void(0)">ALREADY SOLD? UNLOCK PRO NOW</a>
+      </div>
+      <div class="fast-track-image">
+        <img src="/images/pro-hero.jpg" alt="image" />
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="reviewer">
+        <p>
+          "Frontend Mentor gave me portfolio-ready projects and real-world
+          experience that set me apart in interviews. The supportive community
+          and premium challenges directly helped me land my first developer
+          job."
+        </p>
+        <div class="reviewer">
+          <div class="reviewer-info">
+            <img src="/images/pro-avatar-emmilie.jpg" alt="" />
+            <div class="reviewer-contact">
+              <h3>Emmilie</h3>
+              <p>@emestabillo</p>
+            </div>
+          </div>
+          <i
+            aria-hidden="true"
+            class="fa-solid fa-quote-right text-indigo-100 text-[3.5rem]"
+          ></i>
+        </div>
+      </div>
+      <div class="reviewer">
+        <p>
+          "Frontend Mentor’s projects helped me build real-world coding skills
+          and land my first programming job. Upgrading to Pro was worth it for
+          the premium challenges, and the supportive community made learning
+          even more rewarding."
+        </p>
+        <div class="reviewer">
+          <div class="reviewer-info">
+            <img src="/images/pro-avatar-kent.jpg" alt="" />
+            <div class="reviewer-contact">
+              <h3>Kent</h3>
+              <p>@12Kentos</p>
+            </div>
+          </div>
+          <i
+            aria-hidden="true"
+            class="fa-solid fa-quote-right text-indigo-100 text-[3.5rem]"
+          ></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-pro">
+      <div class="why-pro-text">
+        <h1>Why developers choose Pro</h1>
+        <p>
+          Everything you need to build industry-standard projects, showcase your
+          skills, and accelerate your career growth.
+        </p>
+      </div>
+
+      <div class="reasoning">
+        <div class="reasoning-text">
+          <h2>Receive expert-level feedback on every project</h2>
+          <div>
+            <p>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Your personal code mentor:</span>
+              Our AI reports provide comprehensive feedback on HTML, CSS,
+              JavaScript, and accessibility.
+            </p>
+            <p>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>3x more insights:</span>
+              Our AI-enhanced reports catch up to 3x more issues across
+              accessibility, code quality, and structure than our standard
+              reports.
+            </p>
+            <p>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Level up faster:</span>
+              Each report explains how to fix issues, helping you understand the
+              problem, improve your code, and make faster progress.
+            </p>
+          </div>
+        </div>
+        <img src="/images/pro-why-2.jpg" alt="" />
+      </div>
+
+      <div class="reasoning">
+        <img src="/images/pro-why-1.jpg" alt="" />
+        <div class="reasoning-text">
+          <h2>Build a portfolio that gets you hired</h2>
+          <div>
+            <p>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Your personal code mentor:</span>
+              Our AI reports provide comprehensive feedback on HTML, CSS,
+              JavaScript, and accessibility.
+            </p>
+            <p>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>3x more insights:</span>
+              Our AI-enhanced reports catch up to 3x more issues across
+              accessibility, code quality, and structure than our standard
+              reports.
+            </p>
+            <p>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Level up faster:</span>
+              Each report explains how to fix issues, helping you understand the
+              problem, improve your code, and make faster progress.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reasoning">
+        <div class="reasoning-text">
+          <h2>Master the design-to-code workflow that the pros use</h2>
+          <div>
+            <p>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Your personal code mentor:</span>
+              Our AI reports provide comprehensive feedback on HTML, CSS,
+              JavaScript, and accessibility.
+            </p>
+            <p>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>3x more insights:</span>
+              Our AI-enhanced reports catch up to 3x more issues across
+              accessibility, code quality, and structure than our standard
+              reports.
+            </p>
+            <p>
+              <span>Level up faster:</span>
+              Each report explains how to fix issues, helping you understand the
+              problem, improve your code, and make faster progress.
+            </p>
+          </div>
+        </div>
+        <img src="/images/pro-why-3.jpg" alt="" />
+      </div>
+    </section>
+
+    <section class="more-ways">
+      <h2>Plus, more ways to stand out with Pro…</h2>
+
+      <div class="more-ways-cards">
+        <div class="card">
+          <i class="fa-regular fa-eye-slash"></i>
+          <h3>Private solutions</h3>
+          <p>
+            Control what you showcase by making selected solutions private. Hide
+            any work you're not ready to share, so your profile displays only
+            your best and most relevant projects.
+          </p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-infinity"></i>
+          <h3>Unlimited solution screenshots</h3>
+          <p>
+            Perfect your submissions without limits. Compare your work to the
+            original design as often as needed and update your code and
+            screenshots until your solution matches the design.
+          </p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-globe"></i>
+          <h3>Custom solution domains</h3>
+          <p>
+            Share your work your way. Make it easy for others to browse your
+            portfolio, learn more about you, and view your other work whenever
+            they review your solutions.
+          </p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-bolt"></i>
+          <h3>Instant access to community solutions</h3>
+          <p>
+            Learn from others, faster. View community solutions immediately
+            without submitting your own, making it easier to learn new
+            techniques and get unstuck when you need help.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="reviewer">
+        <p>
+          "Frontend Mentor’s design files let me build with accuracy, not
+          guesswork. Pro features like private solutions and unlimited
+          screenshots helped me polish my projects, and the premium challenges
+          directly led to interview calls from my applications."
+        </p>
+        <div class="reviewer">
+          <div class="reviewer-info">
+            <img src="/images/pro-avatar-vanza.jpg" alt="" />
+            <div class="reviewer-contact">
+              <h3>Vanza</h3>
+              <p>@vanzasetia</p>
+            </div>
+          </div>
+          <i
+            aria-hidden="true"
+            class="fa-solid fa-quote-right text-indigo-100 text-[3.5rem]"
+          ></i>
+        </div>
+      </div>
+      <div class="reviewer">
+        <p>
+          "Frontend Mentor showed me the true value of practice over theory. The
+          Pro subscription and Figma designs made it easy to refine my work, and
+          unlimited solution screenshots helped me keep tweaking my solutions."
+        </p>
+        <div class="reviewer">
+          <div class="reviewer-info">
+            <img src="/images/pro-avatar-valter.jpg" alt="" />
+            <div class="reviewer-contact">
+              <h3>Valter</h3>
+              <p>@Valvrauu</p>
+            </div>
+          </div>
+          <i
+            aria-hidden="true"
+            class="fa-solid fa-quote-right text-indigo-100 text-[3.5rem]"
+          ></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="billing">
+      <h1>Choose your billing cycle</h1>
+      <div class="plans">
+        <a href="javascript:void(0)" class="active">FOR INDIVIDUALS</a>
+        <a href="javascript:void(0)">FOR TEAMS</a>
+      </div>
+      <div class="offers">
+        <div>
+          <div class="plan">
+            <h3>Monthly</h3>
+            <h2>$12/mo</h2>
+            <p>Billed monthly</p>
+            <a href="javascript:void(0)" class="upgrade">UPGRADE NOW</a>
+          </div>
+          <h3>
+            <i class="fa-solid fa-circle-check"></i>
+            Free challenges
+          </h3>
+          <h3 class="bold">
+            <i class="fa-solid fa-circle-check"></i>
+            AI-powered solution feedback
+          </h3>
+          <h3 class="bold">
+            <i class="fa-solid fa-circle-check"></i>
+            5 Figma design files/month
+          </h3>
+          <h3 class="bold">
+            <i class="fa-solid fa-circle-check"></i>
+            2 premium challenges/month
+          </h3>
+          <h3>
+            <i class="fa-solid fa-circle-check"></i>
+            Unlimited solution screenshots
+          </h3>
+          <h3>
+            <i class="fa-solid fa-circle-check"></i>
+            Private solutions
+          </h3>
+          <h3>
+            <i class="fa-solid fa-circle-check"></i>
+            Custom solution domains
+          </h3>
+          <h3>
+            <i class="fa-solid fa-circle-check"></i>
+            View challenges solutions early
+          </h3>
+        </div>
+        <div>
+          <h3 class="best-value">BEST VALUE</h3>
+          <div class="plan">
+            <h3>Yearly</h3>
+            <h2>$8/mo</h2>
+            <p>€ 96 billed yearly (save 33% vs monthly)</p>
+            <a href="javascript:void(0)" class="upgrade">UPGRADE NOW</a>
+          </div>
+          <h3>
+            <i class="fa-solid fa-circle-check"></i>
+            Free challenges
+          </h3>
+          <h3 class="bold">
+            <i class="fa-solid fa-circle-check"></i>
+            AI-powered solution feedback
+          </h3>
+          <h3 class="bold">
+            <i class="fa-solid fa-circle-check"></i>
+            Unlimited Figma design files
+          </h3>
+          <h3 class="bold">
+            <i class="fa-solid fa-circle-check"></i>
+            Unlimited premium challenges
+          </h3>
+          <h3>
+            <i class="fa-solid fa-circle-check"></i>
+            Unlimited solution screenshots
+          </h3>
+          <h3>
+            <i class="fa-solid fa-circle-check"></i>
+            Private solutions
+          </h3>
+          <h3>
+            <i class="fa-solid fa-circle-check"></i>
+            Custom solution domains
+          </h3>
+          <h3>
+            <i class="fa-solid fa-circle-check"></i>
+            View challenges solutions early
+          </h3>
+        </div>
+      </div>
+      <a href="javascript:void(0)">
+        <i class="fa-solid fa-dollar-sign"></i>
+        GET PRO FOR FREE
+        <i class="fa-solid fa-dollar-sign"></i>
+      </a>
+      <div class="payment-methods">
+        <ul>
+          <li><img src="/images/cards/visa.png" alt="" /></li>
+          <li><img src="/images/cards/mastercard.png" alt="" /></li>
+          <li><img src="/images/cards/amex.png" alt="" /></li>
+          <li><img src="/images/cards/maestro.png" alt="" /></li>
+          <li><img src="/images/cards/paypal.png" alt="" /></li>
+          <li><img src="/images/cards/gpay.png" alt="" /></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="business">
+      <div class="business-image">
+        <div>
+          <img src="/images/business/pro-ecologi.jpeg" alt="image" />
+          <a href="javascript:void(0)">
+            <img
+              src="/images/business/5f8c344d7109dc001c37d563.png"
+              alt="Ecogoli logo"
+            />
+          </a>
+        </div>
+      </div>
+      <div class="business-text">
+        <h1>We believe in business for good</h1>
+        <p>
+          We strongly believe businesses should use their position to do good in
+          the world. For one of our initiatives, we’ve partnered with Ecogoli so
+          that for every new and renewed subscription, trees are planted. We
+          also fund climate-positive projects.
+        </p>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="reviewer">
+        <p>
+          "Having access to the Figma files with PRO saves time and ensures your
+          project aligns nicely with the design. Instead of guessing font sizes
+          and spacing from images, the Figma file provides precise details. It’s
+          truly worth it!"
+        </p>
+        <div class="reviewer">
+          <div class="reviewer-info">
+            <img src="/images/pro-avatar-george.jpeg" alt="" />
+            <div class="reviewer-contact">
+              <h3>George</h3>
+              <p>@Olatoyan</p>
+            </div>
+          </div>
+          <i
+            aria-hidden="true"
+            class="fa-solid fa-quote-right text-indigo-100 text-[3.5rem]"
+          ></i>
+        </div>
+      </div>
+      <div class="reviewer">
+        <p>
+          "The premium challenges allow me to test my skills by building more
+          complex websites. I strongly recommend using Frontend Mentor
+          challenges to build your portfolio."
+        </p>
+        <div class="reviewer">
+          <div class="reviewer-info">
+            <img src="/images/pro-avatar-jakub.jpeg" alt="" />
+            <div class="reviewer-contact">
+              <h3>Jakub</h3>
+              <p>@jakubfiglak</p>
+            </div>
+          </div>
+          <i
+            aria-hidden="true"
+            class="fa-solid fa-quote-right text-indigo-100 text-[3.5rem]"
+          ></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="FAQ">
+      <h1>Frequently Asked Questions</h1>
+      <div class="questions">
+        <div>
+          <div class="question">
+            <h3>Can I get my employer to pay for my subscription?</h3>
+            <i class="fa-solid fa-plus"></i>
+            <i class="fa-solid fa-minus"></i>
+          </div>
+          <div class="answer">
+            <p>
+              If you're employed as a developer, your employer should be happy
+              to pay for your subscription as part of your training budget. Be
+              sure to ask them first. If they're happy to do so, complete the
+              checkout and then send an email to hi@frontendmentor.io with the
+              company's name and address, and we'll update the invoice.
+            </p>
+          </div>
+        </div>
+        <div>
+          <div class="question">
+            <h3>Why are there credits limits on the monthly subscription?</h3>
+            <i class="fa-solid fa-plus"></i>
+            <i class="fa-solid fa-minus"></i>
+          </div>
+          <div class="answer">
+            <p>
+              Due to the downloadable nature of our Pro assets (design files,
+              premium challenges), we need credit limits for monthly
+              subscribers. Otherwise, someone could subscribe for a month,
+              download everything, and immediately cancel. So we need the limits
+              in place so we can function as a business. The limits we've chosen
+              allow a lot of practice on a month-to-month basis. You can
+              download 5x design files for our free challenges, and you can take
+              2x premium challenges.
+            </p>
+          </div>
+        </div>
+        <div>
+          <div class="question">
+            <h3>Do you offer discounts?</h3>
+            <i class="fa-solid fa-plus"></i>
+            <i class="fa-solid fa-minus"></i>
+          </div>
+          <div class="answer">
+            <p>
+              We don't offer any discounts on the Pro subscription beyond the
+              regional discounts that we automatically apply. We have lots of
+              free challenges, so we'd recommend using them. Then, if you feel
+              you'll get value from the Pro subscription, you can upgrade.
+            </p>
+          </div>
+        </div>
+        <div>
+          <div class="question">
+            <h3>Do you offer refunds?</h3>
+            <i class="fa-solid fa-plus"></i>
+            <i class="fa-solid fa-minus"></i>
+          </div>
+          <div class="answer">
+            <p>
+              We offer a "fair use" refund policy within 14-days of starting
+              your first subscription. Fair use means that if you download one
+              or two premium assets (designs, premium challenges) and decide
+              it's not for you, we're happy to process a refund. After all, we
+              want you to be satisfied with your purchase! But if you've
+              downloaded three or more premium assets and then requested a
+              refund, we reserve the right to say no. To request a refund, email
+              hi@frontendmentor.io within 14-days of starting your subscription.
+            </p>
+          </div>
+        </div>
+        <div>
+          <div class="question">
+            <h3>Can I cancel my subscription any time?</h3>
+            <i class="fa-solid fa-plus"></i>
+            <i class="fa-solid fa-minus"></i>
+          </div>
+          <div class="answer">
+            <p>
+              Definitely! We provide easy account management through the
+              Settings page. Click on the Billing tab, and you'll be able to
+              manage your subscription without a problem.
+            </p>
+          </div>
+        </div>
+        <div>
+          <div class="question">
+            <h3>Does the subscription auto-renew?</h3>
+            <i class="fa-solid fa-plus"></i>
+            <i class="fa-solid fa-minus"></i>
+          </div>
+          <div class="answer">
+            <p>
+              Our subscriptions do auto-renew at the end of their term. You can
+              easily manage your subscription by going to Settings > Billing. We
+              send you an email reminder a few days before your subscription
+              renews to make sure you don't get caught out.
+            </p>
+          </div>
+        </div>
+        <div>
+          <div class="question">
+            <h3>What happens when my subscription expires?</h3>
+            <i class="fa-solid fa-plus"></i>
+            <i class="fa-solid fa-minus"></i>
+          </div>
+          <div class="answer">
+            <p>
+              When your subscription expires, all private solutions are made
+              public. You go back to having five screenshot credits per month.
+              If you have a yearly subscription, your design and premium credits
+              reset to zero. If you have a monthly subscription, unused credits
+              remain on your account until you use them.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="practice">
+      <div>
+        <h1>Ready to start practicing like a pro?</h1>
+        <p>
+          Join thousands of developers honing their skills, creating incredible
+          portfolios, and gaining hands-on experience using a professional
+          workflow.
+        </p>
+        <a href="javascript:void(0)">UNLOCK PRO NOW</a>
+      </div>
+    </section>
+
+    <section class="footer-section">
+      <nav>
+        <img src="/images/logo.svg" alt="image" />
+        <ul>
+          <li>
+            <a href="javascript:void(0)">
+              <i class="fa-brands fa-discord"></i>
+            </a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">
+              <i class="fa-brands fa-xing"></i>
+            </a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <div class="footer-section-lists">
+        <div class="stay-up">
+          <h2>Stay up to date</h2>
+          <p>
+            with new challenges, featured solutions, selected articles, and our
+            latest news
+          </p>
+          <form action="" class="subscribe-form">
+            <input type="email" name="" id="" placeholder="email@example.com" />
+            <a href="javascript:void(0)">SUBSCRIBE</a>
+          </form>
+        </div>
+        <ul>
+          <li>
+            <h3>Frontend Mentor</h3>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Unlock Pro</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Contact us</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">FAQs</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Become a partner</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Use cases</a>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <h3>Explore</h3>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Learning paths</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Challenges</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Solutions</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Articles</a>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <h3>Community</h3>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Discord</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Guidelines</a>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <h3>For companies</h3>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Hire developers</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Train developers</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>
+        <p>© Frontend Mentor 2019 - 2025</p>
+      </div>
+      <div>
+        <ul>
+          <li>
+            <a href="javascript:void(0)">Terms</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Cookie Policy</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">Privacy Policy</a>
+          </li>
+          <li>
+            <a href="javascript:void(0)">License</a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
